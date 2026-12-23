@@ -1,0 +1,808 @@
+[
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:[\\w*]+[\\t ]+)*[*]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)\\w+[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+   "nameExprs": [
+    "\\w+(?=[\\t ]*\\()"
+   ]
+  },
+  "id": "c"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:[\\w:<>*&~,]+[\\t ]+)*[*&]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)[\\w~]+[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "[\\w~]+(?=[\\t ]*\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:template[\\t ]*<[^>]*>\\s*)?(?:class|struct)[\\t ]+[\\w\\t ]+(?::[^{;]*)?\\{",
+   "nameExprs": [
+    "(?:class|struct)[\\t ]+[\\w\\t ]+",
+    "\\w+(?=[\\t ]*$)"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [
+    "[\\w~]+(?:::[\\w~]+)*(?=[\\t ]*\\()",
+    "^[\\w:]+(?=::)"
+   ],
+   "mainExpr": "^[\\t ]*(?:[\\w:<>*&~,]+[\\t ]+)*[*&]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)[\\w~]+(?:::[\\w~]+)*[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+   "nameExprs": [
+    "[\\w~]+(?:::[\\w~]+)*(?=[\\t ]*\\()",
+    "[\\w~]+$"
+   ]
+  },
+  "id": "cpp"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:[\\w:<>*&~,]+[\\t ]+)*[*&]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)[\\w~]+[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "[\\w~]+(?=[\\t ]*\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:template[\\t ]*<[^>]*>\\s*)?(?:class|struct)[\\t ]+[\\w\\t ]+(?::[^{;]*)?\\{",
+   "nameExprs": [
+    "(?:class|struct)[\\t ]+[\\w\\t ]+",
+    "\\w+(?=[\\t ]*$)"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [
+    "[\\w~]+(?:::[\\w~]+)*(?=[\\t ]*\\()",
+    "^[\\w:]+(?=::)"
+   ],
+   "mainExpr": "^[\\t ]*(?:[\\w:<>*&~,]+[\\t ]+)*[*&]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)[\\w~]+(?:::[\\w~]+)*[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+   "nameExprs": [
+    "[\\w~]+(?:::[\\w~]+)*(?=[\\t ]*\\()",
+    "[\\w~]+$"
+   ]
+  },
+  "id": "d"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "@end\\b",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*[-+][\\t ]*\\([^)]*\\)[\\t ]*\\w+",
+    "nameExprs": [
+     "\\w+$"
+    ]
+   },
+   "mainExpr": "^[\\t ]*@(?:implementation|interface)[\\t ]+\\w+",
+   "nameExprs": [
+    "(?:implementation|interface)[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "@(?:implementation|interface)\\b"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:[\\w*]+[\\t ]+)*[*]*(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)\\w+[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+   "nameExprs": [
+    "\\w+(?=[\\t ]*\\()"
+   ]
+  },
+  "id": "objectivec"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:public|private|protected|internal|static|final|abstract|synchronized|native|override|virtual|async|sealed|extern|unsafe|new|default|partial|readonly|strictfp)[\\t ]+)*(?:[\\w<>\\[\\],.?]+[\\t ]+){0,3}(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)\\w+[\\t ]*(?:<[^>]*>)?[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "\\w+(?=[\\t ]*(?:<[^>]*>)?[\\t ]*\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:(?:public|private|protected|internal|static|final|abstract|synchronized|native|override|virtual|async|sealed|extern|unsafe|new|default|partial|readonly|strictfp)[\\t ]+)*(?:class|interface|enum|record|struct)[\\t ]+\\w+[^{;]*\\{",
+   "nameExprs": [
+    "(?:class|interface|enum|record|struct)[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "id": "java"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:public|private|protected|internal|static|final|abstract|synchronized|native|override|virtual|async|sealed|extern|unsafe|new|default|partial|readonly|strictfp)[\\t ]+)*(?:[\\w<>\\[\\],.?]+[\\t ]+){0,3}(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)\\w+[\\t ]*(?:<[^>]*>)?[\\t ]*\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "\\w+(?=[\\t ]*(?:<[^>]*>)?[\\t ]*\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:(?:public|private|protected|internal|static|final|abstract|synchronized|native|override|virtual|async|sealed|extern|unsafe|new|default|partial|readonly|strictfp)[\\t ]+)*(?:class|interface|enum|record|struct)[\\t ]+\\w+[^{;]*\\{",
+   "nameExprs": [
+    "(?:class|interface|enum|record|struct)[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "id": "csharp"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:static|async|get|set|public|private|protected|readonly|override|abstract)[\\t ]+)*\\*?(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)(?!function\\b)#?\\w+[\\t ]*(?:<[^>]*>)?\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "#?\\w+(?=[\\t ]*(?:<[^>]*>)?\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:abstract[\\t ]+)?class[\\t ]+\\w+[^{]*\\{",
+   "nameExprs": [
+    "class[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:async[\\t ]+)?function\\b[\\t ]*\\*?[\\t ]*\\w+[\\t ]*\\(|^[\\t ]*(?:export[\\t ]+)?(?:const|let|var)[\\t ]+\\w+[\\t ]*=[\\t ]*(?:async[\\t ]+)?(?:function\\b|\\([^()]*\\)[\\t ]*=>|\\w+[\\t ]*=>)",
+   "nameExprs": [
+    "function\\b[\\t ]*\\*?[\\t ]*\\w+|(?:const|let|var)[\\t ]+\\w+",
+    "\\w+$"
+   ]
+  },
+  "id": "javascript"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:static|async|get|set|public|private|protected|readonly|override|abstract)[\\t ]+)*\\*?(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)(?!function\\b)#?\\w+[\\t ]*(?:<[^>]*>)?\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "#?\\w+(?=[\\t ]*(?:<[^>]*>)?\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:abstract[\\t ]+)?class[\\t ]+\\w+[^{]*\\{",
+   "nameExprs": [
+    "class[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:async[\\t ]+)?function\\b[\\t ]*\\*?[\\t ]*\\w+[\\t ]*\\(|^[\\t ]*(?:export[\\t ]+)?(?:const|let|var)[\\t ]+\\w+[\\t ]*=[\\t ]*(?:async[\\t ]+)?(?:function\\b|\\([^()]*\\)[\\t ]*=>|\\w+[\\t ]*=>)",
+   "nameExprs": [
+    "function\\b[\\t ]*\\*?[\\t ]*\\w+|(?:const|let|var)[\\t ]+\\w+",
+    "\\w+$"
+   ]
+  },
+  "id": "typescript"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:static|async|get|set|public|private|protected|readonly|override|abstract)[\\t ]+)*\\*?(?!(?:if|while|for|switch|return|else|sizeof|catch|do|case|new|delete|throw|using|lock|foreach|typeof)\\b)(?!function\\b)#?\\w+[\\t ]*(?:<[^>]*>)?\\([^;{}()]*(?:\\([^;{}()]*\\)[^;{}()]*)*\\)[^;{}]*\\{",
+    "nameExprs": [
+     "#?\\w+(?=[\\t ]*(?:<[^>]*>)?\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:abstract[\\t ]+)?class[\\t ]+\\w+[^{]*\\{",
+   "nameExprs": [
+    "class[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:export[\\t ]+)?(?:default[\\t ]+)?(?:async[\\t ]+)?function\\b[\\t ]*\\*?[\\t ]*\\w+[\\t ]*\\(|^[\\t ]*(?:export[\\t ]+)?(?:const|let|var)[\\t ]+\\w+[\\t ]*=[\\t ]*(?:async[\\t ]+)?(?:function\\b|\\([^()]*\\)[\\t ]*=>|\\w+[\\t ]*=>)",
+   "nameExprs": [
+    "function\\b[\\t ]*\\*?[\\t ]*\\w+|(?:const|let|var)[\\t ]+\\w+",
+    "\\w+$"
+   ]
+  },
+  "id": "embeddedjsnotinmenu"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:public|private|protected|static|abstract|final)[\\t ]+)*function[\\t ]+&?\\w+[\\t ]*\\(",
+    "nameExprs": [
+     "\\w+(?=[\\t ]*\\()"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:(?:abstract|final|readonly)[\\t ]+)*(?:class|interface|trait|enum)[\\t ]+\\w+[^{]*\\{",
+   "nameExprs": [
+    "(?:class|interface|trait|enum)[\\t ]+\\w+",
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s:(?://|#)[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*function[\\t ]+&?\\w+[\\t ]*\\(",
+   "nameExprs": [
+    "\\w+(?=[\\t ]*\\()"
+   ]
+  },
+  "id": "php"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:async[\\t ]+)?def[\\t ]+\\w+",
+    "nameExprs": [
+     "\\w+$"
+    ]
+   },
+   "indentBased": true,
+   "mainExpr": "^[\\t ]*class[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:async[\\t ]+)?def[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "python"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:static[\\t ]+)?func[\\t ]+\\w+",
+    "nameExprs": [
+     "\\w+$"
+    ]
+   },
+   "indentBased": true,
+   "mainExpr": "^[\\t ]*class[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:static[\\t ]+)?func[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "gdscript"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*def[\\t ]+(?:self\\.)?[\\w.?!=]+",
+    "nameExprs": [
+     "[\\w?!=]+$"
+    ]
+   },
+   "indentBased": true,
+   "mainExpr": "^[\\t ]*(?:class|module)[\\t ]+[\\w:]+",
+   "nameExprs": [
+    "[\\w:]+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*def[\\t ]+(?:self\\.)?[\\w.?!=]+",
+   "nameExprs": [
+    "[\\w?!=]+$"
+   ]
+  },
+  "id": "ruby"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:pub(?:\\([^)]*\\))?[\\t ]+)?(?:(?:const|async|unsafe|extern(?:[\\t ]+\\\"[^\\\"]*\\\")?)[\\t ]+)*fn[\\t ]+\\w+",
+    "nameExprs": [
+     "\\w+$"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:pub[\\t ]+)?(?:unsafe[\\t ]+)?(?:impl|trait)\\b[^{;]*\\{",
+   "nameExprs": [
+    "(?:impl|trait)(?:[\\t ]*<[^>]*>)?[\\t ]+[^{\\r\\n]+",
+    "(?<=[\\t ])[^\\t ].*"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:pub(?:\\([^)]*\\))?[\\t ]+)?(?:(?:const|async|unsafe|extern(?:[\\t ]+\\\"[^\\\"]*\\\")?)[\\t ]+)*fn[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "rust"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [
+    "\\([^)]*\\)",
+    "\\w+(?=[\\t ]*\\))"
+   ],
+   "mainExpr": "^func[\\t ]+(?:\\([^)]*\\)[\\t ]*)?\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "go"
+ },
+ {
+  "classRange": {
+   "closeSymbol": "\\}",
+   "function": {
+    "classNameExprs": [],
+    "mainExpr": "^[\\t ]*(?:(?:public|private|internal|fileprivate|open|final|static|class|override|mutating|nonisolated|@\\w+(?:\\([^)]*\\))?)[\\t ]+)*(?:func[\\t ]+[^\\s(<]+|init[?!]?(?=[\\t ]*[(<])|deinit\\b)",
+    "nameExprs": [
+     "(?:func[\\t ]+[^\\s(<]+|init[?!]?|deinit)$",
+     "\\S+$"
+    ]
+   },
+   "mainExpr": "^[\\t ]*(?:(?:public|private|internal|fileprivate|open|final|@\\w+)[\\t ]+)*(?:class|struct|enum|extension|protocol|actor)[\\t ]+[\\w.]+[^{]*\\{",
+   "nameExprs": [
+    "(?:class|struct|enum|extension|protocol|actor)[\\t ]+[\\w.]+",
+    "[\\w.]+$"
+   ],
+   "openSymbol": "\\{"
+  },
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^(?:(?:public|private|internal|fileprivate|@\\w+)[\\t ]+)*func[\\t ]+[^\\s(<]+",
+   "nameExprs": [
+    "\\S+$"
+   ]
+  },
+  "id": "swift"
+ },
+ {
+  "commentExpr": "(?m:^=\\w.*?^=cut\\b)|(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*sub[\\t ]+[\\w:]+",
+   "nameExprs": [
+    "[\\w:]+$"
+   ]
+  },
+  "id": "perl"
+ },
+ {
+  "commentExpr": "(?s:--\\[\\[.*?\\]\\])|(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:local[\\t ]+)?function[\\t ]+[\\w.:]+|^[\\t ]*(?:local[\\t ]+)?[\\w.]+[\\t ]*=[\\t ]*function\\b",
+   "nameExprs": [
+    "(?<=function)[\\t ]+[\\w.:]+|[\\w.]+(?=[\\t ]*=)",
+    "[\\w.:]+$"
+   ]
+  },
+  "id": "lua"
+ },
+ {
+  "commentExpr": "(?s:--\\[\\[.*?\\]\\])|(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:local[\\t ]+)?function[\\t ]+[\\w.:]+|^[\\t ]*(?:local[\\t ]+)?[\\w.]+[\\t ]*=[\\t ]*function\\b",
+   "nameExprs": [
+    "(?<=function)[\\t ]+[\\w.:]+|[\\w.]+(?=[\\t ]*=)",
+    "[\\w.:]+$"
+   ]
+  },
+  "id": "hollywood"
+ },
+ {
+  "commentExpr": "(?-s:^[\\t ]*#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:function[\\t ]+[\\w.:-]+(?:[\\t ]*\\(\\))?|[\\w.:-]+[\\t ]*\\(\\))",
+   "nameExprs": [
+    "(?:function[\\t ]+)?[\\w.:-]+",
+    "[\\w.:-]+$"
+   ]
+  },
+  "id": "shell"
+ },
+ {
+  "commentExpr": "(?i-s:^[\\t ]*(?:rem\\b|::)[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^:[^:\\s]\\S*",
+   "nameExprs": [
+    "[^:\\s]\\S*"
+   ]
+  },
+  "id": "batch"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*create[\\t ]+(?:or[\\t ]+(?:replace|alter)[\\t ]+)?(?:procedure|proc|function|trigger|view|table)[\\t ]+[\\w.\\[\\]\\\"`]+",
+   "nameExprs": [
+    "[\\w.\\[\\]\\\"`]+$"
+   ]
+  },
+  "id": "sql"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*create[\\t ]+(?:or[\\t ]+(?:replace|alter)[\\t ]+)?(?:procedure|proc|function|trigger|view|table)[\\t ]+[\\w.\\[\\]\\\"`]+",
+   "nameExprs": [
+    "[\\w.\\[\\]\\\"`]+$"
+   ]
+  },
+  "id": "microsofttransactsql"
+ },
+ {
+  "commentExpr": "(?s:\\{.*?\\}|\\(\\*.*?\\*\\))|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [
+    "[\\w.]+$",
+    "^\\w+(?=\\.)"
+   ],
+   "mainExpr": "(?i)^[\\t ]*(?:class[\\t ]+)?(?:procedure|function|constructor|destructor)[\\t ]+[\\w.]+|^[\\t ]*\\[\\w+\\]",
+   "nameExprs": [
+    "[\\w.]+(?=\\]?$)",
+    "\\w+$"
+   ]
+  },
+  "id": "pascal"
+ },
+ {
+  "commentExpr": "(?s:\\{.*?\\}|\\(\\*.*?\\*\\))|(?-s://[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [
+    "[\\w.]+$",
+    "^\\w+(?=\\.)"
+   ],
+   "mainExpr": "(?i)^[\\t ]*(?:class[\\t ]+)?(?:procedure|function|constructor|destructor)[\\t ]+[\\w.]+|^[\\t ]*\\[\\w+\\]",
+   "nameExprs": [
+    "[\\w.]+(?=\\]?$)",
+    "\\w+$"
+   ]
+  },
+  "id": "innosetup"
+ },
+ {
+  "commentExpr": "(?-s:'[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?im)^[\\t ]*(?:(?:public|private|friend|protected|shared|overrides|overridable|static|async)[\\t ]+)*(?:sub|function|property(?:[\\t ]+(?:get|let|set))?)[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "visualbasic"
+ },
+ {
+  "commentExpr": "(?s:<#.*?#>)|(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:function|filter)[\\t ]+[\\w:.-]+",
+   "nameExprs": [
+    "[\\w:.-]+$"
+   ]
+  },
+  "id": "powershell"
+ },
+ {
+  "commentExpr": "(?-s:^[\\t ]*[;#][^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*\\[\\[?[^\\]\\r\\n]+\\]\\]?",
+   "nameExprs": [
+    "[^\\[\\]]+"
+   ]
+  },
+  "id": "inifile"
+ },
+ {
+  "commentExpr": "(?-s:^[\\t ]*[;#][^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*\\[\\[?[^\\]\\r\\n]+\\]\\]?",
+   "nameExprs": [
+    "[^\\[\\]]+"
+   ]
+  },
+  "id": "properties"
+ },
+ {
+  "commentExpr": "(?-s:^[\\t ]*[;#][^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*\\[\\[?[^\\]\\r\\n]+\\]\\]?",
+   "nameExprs": [
+    "[^\\[\\]]+"
+   ]
+  },
+  "id": "toml"
+ },
+ {
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\w./%$(){}-]+(?:[\\t ]+[\\w./%$(){}-]+)*[\\t ]*::?(?!=)",
+   "nameExprs": [
+    "^[^:]+"
+   ]
+  },
+  "id": "makefile"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*[^\\s{};/@][^{};]*?(?=[\\t ]*\\{)",
+   "nameExprs": []
+  },
+  "id": "css"
+ },
+ {
+  "commentExpr": "(?-s:(?<!\\\\)%[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "\\\\(?:part|chapter|section|subsection|subsubsection|paragraph)\\*?\\{[^}]*\\}",
+   "nameExprs": [
+    "\\{[^}]*\\}",
+    "[^{}]+"
+   ]
+  },
+  "id": "tex"
+ },
+ {
+  "commentExpr": "(?-s:(?<!\\\\)%[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "\\\\(?:part|chapter|section|subsection|subsubsection|paragraph)\\*?\\{[^}]*\\}",
+   "nameExprs": [
+    "\\{[^}]*\\}",
+    "[^{}]+"
+   ]
+  },
+  "id": "latex"
+ },
+ {
+  "commentExpr": "(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:overriding[\\t ]+)?(?:procedure|function|task|package|entry)[\\t ]+(?:body[\\t ]+)?[\\w.]+",
+   "nameExprs": [
+    "[\\w.]+$"
+   ]
+  },
+  "id": "ada"
+ },
+ {
+  "commentExpr": "(?-s:![^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:(?:pure|elemental|recursive|module|impure)[\\t ]+)*(?:[\\w*()=]+[\\t ]+)?(?:subroutine|function|program)[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "fortranfreeform"
+ },
+ {
+  "commentExpr": "(?-s:![^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:(?:pure|elemental|recursive|module|impure)[\\t ]+)*(?:[\\w*()=]+[\\t ]+)?(?:subroutine|function|program)[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "fortranfixedform"
+ },
+ {
+  "commentExpr": "(?s:\\{-.*?-\\})|(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[a-z_][\\w']*(?=[\\t ]*::)",
+   "nameExprs": []
+  },
+  "id": "haskell"
+ },
+ {
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:proc|func|method|iterator|macro|template|converter)[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "nim"
+ },
+ {
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*(?:(?:multi|proto|our|my)[\\t ]+)*(?:sub|method|submethod)[\\t ]+[\\w:'-]+",
+   "nameExprs": [
+    "[\\w:'-]+$"
+   ]
+  },
+  "id": "raku"
+ },
+ {
+  "commentExpr": "(?-s:;[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*[A-Za-z_.$][\\w.$@?]*:(?!:)|(?i)^\\w+[\\t ]+proc\\b",
+   "nameExprs": [
+    "[\\w.$@?]+"
+   ]
+  },
+  "id": "assembly"
+ },
+ {
+  "commentExpr": "(?si:#c(?:s|omments-start)\\b.*?#c(?:e|omments-end)\\b)|(?-s:;[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*func[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "autoit"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s:[;#][^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:function|section(?:group)?|macro|pageex)[\\t ]+(?:/o[\\t ]+)?(?:\\\"[^\\\"\\r\\n]*\\\"|\\S+)",
+   "nameExprs": [
+    "(?:\\\"[^\\\"\\r\\n]*\\\"|\\S+)$"
+   ]
+  },
+  "id": "nsis"
+ },
+ {
+  "commentExpr": "(?-s:--[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*(?:entity|architecture|package(?:[\\t ]+body)?|component|(?:(?:pure|impure)[\\t ]+)?function|procedure)[\\t ]+\\w+(?:[\\t ]+of[\\t ]+\\w+)?",
+   "nameExprs": [
+    "(?i)\\w+(?:[\\t ]+of[\\t ]+\\w+)?$"
+   ]
+  },
+  "id": "vhdl"
+ },
+ {
+  "commentExpr": "(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*[\\w.]+[\\t ]*(?:<-|=)[\\t ]*function\\b",
+   "nameExprs": [
+    "[\\w.]+"
+   ]
+  },
+  "id": "r"
+ },
+ {
+  "commentExpr": "(?-s:^[\\t ]*#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*proc[\\t ]+[\\w:]+",
+   "nameExprs": [
+    "[\\w:]+$"
+   ]
+  },
+  "id": "tcl"
+ },
+ {
+  "commentExpr": "(?-s:%[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*function\\b[^\\r\\n(]*",
+   "nameExprs": [
+    "\\w+[\\t ]*$",
+    "\\w+"
+   ]
+  },
+  "id": "matlab"
+ },
+ {
+  "commentExpr": "(?-s:%[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[a-z]\\w*(?=\\()",
+   "nameExprs": []
+  },
+  "id": "erlang"
+ },
+ {
+  "commentExpr": "(?s:###.*?###)|(?-s:#[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "^[\\t ]*[\\w.@$]+[\\t ]*[:=][\\t ]*(?:\\([^)]*\\)[\\t ]*)?[-=]>",
+   "nameExprs": [
+    "[\\w.@$]+"
+   ]
+  },
+  "id": "coffeescript"
+ },
+ {
+  "commentExpr": "(?-s:^.{6}\\*[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?im)^[\\t ]{0,7}[A-Za-z0-9][\\w-]*(?:[\\t ]+section)?[\\t ]*\\.[\\t ]*$",
+   "nameExprs": [
+    "[\\w-]+(?:[\\t ]+section)?"
+   ]
+  },
+  "id": "cobol"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)|(?-s:\\|[^\\r\\n]*)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*function\\b[^(\\r\\n]*",
+   "nameExprs": [
+    "\\w+[\\t ]*$",
+    "\\w+"
+   ]
+  },
+  "id": "baanc"
+ },
+ {
+  "commentExpr": "(?s:/\\*.*?\\*/)",
+  "function": {
+   "classNameExprs": [],
+   "mainExpr": "(?i)^[\\t ]*%macro[\\t ]+\\w+",
+   "nameExprs": [
+    "\\w+$"
+   ]
+  },
+  "id": "sas"
+ }
+]

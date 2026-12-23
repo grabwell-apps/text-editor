@@ -1,0 +1,7 @@
+{
+  "id": "json-tools",
+  "name": "JSON Tools",
+  "version": "1.0",
+  "description": "Formats or compacts JSON in the selection, or in the whole document when nothing is selected.",
+  "author": "Grabwell Utilities"
+}

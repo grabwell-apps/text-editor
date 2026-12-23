@@ -1,0 +1,7 @@
+{
+  "id": "markdown-tables",
+  "name": "Markdown Table Formatter",
+  "version": "1.0",
+  "description": "Lines up the columns of the Markdown table around the caret (or every table in the selection), keeping each column's alignment.",
+  "author": "Grabwell Utilities"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "trim-on-save",
+  "name": "Trim on Save",
+  "version": "1.0",
+  "description": "Removes spaces and tabs at the ends of lines each time a document is saved. Switch it per kind of file with the command in its menu.",
+  "author": "Grabwell Utilities"
+}

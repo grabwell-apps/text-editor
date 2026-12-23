@@ -1,0 +1,7 @@
+{
+  "id": "word-frequency",
+  "name": "Word Frequency",
+  "version": "1.0",
+  "description": "Counts how often each word appears in the selection or document and lists them in a new tab, most frequent first.",
+  "author": "Grabwell Utilities"
+}

@@ -1,0 +1,5006 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "\"%@\" already exists. Do you want to replace it?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "\"%@\" cannot be opened:\nFolder \"%@\" doesn't exist.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "\"%@\" doesn't exist. Create it?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "%@\n\nCommand: %@": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "%@ %@ is available": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "%@ %@ is the newest version available.": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "%@ %@ part": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ Style": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "%@ Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "%@ cannot be found on this Mac.": {
+      "comment": "ViewCommands.swift",
+      "extractionState": "manual"
+    },
+    "%@ couldn't save \"%@\" with administrator rights.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "%@ files are about to be opened.\nAre you sure?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "%@ font": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ font size": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ is in English for now; translations are added to its String Catalog. The choice applies the next time it starts.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ loading time": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "%@ margin in millimetres": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ now opens %@ file type%@.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "%@ numbers use %@!": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "%@'s full read-only saving forbidden mode (-fullReadOnlySavingForbidden) prevented saving \"%@\".": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "(0 = never)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "(0 = no limit)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    ". matches newline": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "0 = the editor's size": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "1–257 characters; 0 = no limit": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "2 find buttons mode": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "A language name has at most %@ characters.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "A sub-folder of the folder you want to add exists.\nPlease remove its root from the panel before you add folder \"%@\".": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "A theme with this name already exists.": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "ASCII -> HEX": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "ASCII characters (0-127)": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Abbreviation": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "About %@": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "About %@…": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Activate %@": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "Add": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Add Files from Directory…": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Add Files…": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Add Folder": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Add New Project": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Add one or more column numbers separated by spaces; each draws a vertical line. Background mode colours the text beyond a single edge instead.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Add puts the variable into the header or footer part you last typed in.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Add your character as part of word": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Advanced": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Advanced adds a level after an opening brace (and after \":\" in Python) and lines up a closing brace with its opener.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "After replacing, don't move to the following occurrence": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Aligned": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "All Styles": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Allow Auto-Completion": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow Brace Match": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow Smart Highlighting": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow URL Clickable Link": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow anywhere": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Allow backward search in regular expression mode": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow folding of comments": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Allow loading symlinks in Folder as Workspace panel": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow on several lines": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Allow preceding whitespace": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Alternate icons": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Always": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Always Yes": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Always on Top": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Always open a new document in addition at startup": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Always open files from outside in a new window": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Always use this folder:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Append extension": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Apply Color %@": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Apply Color to Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Apply appearance settings to C0, C1 & Unicode EOL": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Apply custom colour to selected text foreground": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Apply to opened ANSI files": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure you want to delete this shortcut?": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure you want to reload the current file and lose the changes made in %@?": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure you want to remove this file from the project?": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure you want to replace all occurrences in all open documents?": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure you want to save all modified documents?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Are you sure?": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Arrow": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "As Integers": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Auto-Completion": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Auto-Insert": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Auto-indent": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Auto-updater": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Auto-updater:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Autodetect character encoding": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Available items": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Back to the normal window": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Background color": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Background colour": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Background mode": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Backspace key unindents instead of removing single space": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Backup": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Backup interval in seconds": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Backup on save": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Backup path:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Backward direction": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Backward search is turned off for regular expressions because it can give unexpected results.\n\nUse Normal or Extended mode to search backward, or search forward. Press OK to open the Find window on the Regular expression option.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Bar width:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Basic": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Before exporting, save your language definition by clicking \"Save As...\" button": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Begin/End Select": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Begin/End Select in Column Mode": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Behaviour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Below the title, icons from the left (as on Windows)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Black on white": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Blank Operations": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Blink rate:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Block": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Block Comment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Block Uncomment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Block after": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Bold": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Bookmark": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Bookmark line": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Both": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Box tree": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Bring back this theme as %@ ships it": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Built with": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "By Length": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Bytes per line (0 = no line breaks):": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "CONFLICT FOUND!": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Cancel": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Cancelling operation, please wait...": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Cannot change the Locked flag of \"%@\".\n%@": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "Cannot create the file \"%@\".": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Cannot find the file to reload.": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Cannot open file \"%@\".": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Cannot rename \"%@\".\n%@": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Cannot save file.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Cannot save the session.\n%@": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Cannot save the theme.": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Cannot start printer document.": {
+      "comment": "Printing.swift",
+      "extractionState": "manual"
+    },
+    "Caret Settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Caret blink period in milliseconds": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Caret position": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Caret position — double-click to go to a line": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Catalogue: %@ extension%@ that come with %@ %@ · ": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Category": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Change History": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Change History bar width": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Change History is shown for documents opened from now on.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Change Search Engine…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Change file full path name": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Change inactive tab color": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Change the custom colours in the Style Configurator…": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Character": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Character Panel": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Character Sets": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Check for Updates…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Check for updates automatically": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Choose a %@ or Notepad++ session file": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Choose a Notepad++ contextMenu.xml or tabContextMenu.xml file": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Choose a Notepad++ shortcuts.xml file": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Choose a file type.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Choose a program or file": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Choose an extension folder, a .js file or a .zip archive": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Choose files to generate %@…": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Choose folders to add to Folder as Workspace": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Choose them in Settings › Style Configurator.": {
+      "comment": "StyleCommands.swift",
+      "extractionState": "manual"
+    },
+    "Choose theme files (%@ .json or Notepad++ style theme .xml)": {
+      "comment": "StyleCommands.swift",
+      "extractionState": "manual"
+    },
+    "Circle tree": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Clear": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Clear %@ Style": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clear All Bookmarks": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clear Change History": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clear Read-Only for All Documents": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clear Style": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Clear all": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Clear all Styles": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clear all marks": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Clickable Link Settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Clipboard History": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Clone to Other View": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close": {
+      "comment": "Dock.swift",
+      "extractionState": "manual"
+    },
+    "Close %@": {
+      "comment": "Dock.swift",
+      "extractionState": "manual"
+    },
+    "Close All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All Unchanged": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All but Current Document": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All but Pinned Documents": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All but This": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All to the Left": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close All to the Right": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close Menu Bar Icon": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "Close Multiple Documents": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close Multiple Tabs": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Close Others": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Close Selected": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Close incremental search": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Close these search results": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Close to the menu bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Close:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Closing delimiter": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Cloud & Link": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Codepoint": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Colour Options": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Colour Style": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Colourful": {
+      "comment": "MainWindow+Settings.swift",
+      "extractionState": "manual"
+    },
+    "Colourful gives each button its own colours. System Accent follows the accent colour chosen in System Settings › Appearance.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Column / Multi-Selection Editor": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Column Editor…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Column Mode Tip": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "Column Mode…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Comma": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Command Line Arguments": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "Command Line Arguments…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Command line": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Comment line style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Comment style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Comment/Uncomment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Complete": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Confirm \"Replace All in All Opened Documents\" action": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Confirm Replace All in All Opened Documents": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Constant width": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Content Length Ascending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Content Length Descending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Continue": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Continue character": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Conversion": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "Conversion Panel": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Convert Case to": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Convert to %@": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Converter": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Converter Options": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "Copy": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy %@": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Copy All File Paths": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy All Filenames": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Binary Content": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Bookmarked Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Current Dir. Path": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Current Filename": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Current Full File Path": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy File Name": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Folder Path": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Full File Path": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Link": {
+      "comment": "AutoCompletion.swift",
+      "extractionState": "manual"
+    },
+    "Copy Link Command": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "Copy Marked Text": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Copy Name(s)": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Copy Path": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Copy Pathname(s)": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Copy Selected Line(s)": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Copy Selected Names": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Copy Selected Pathname(s)": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Copy Selected Pathnames": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Copy Styled Text": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy Text with Syntax Highlighting": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy a tone": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Copy a tone into Customized": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Copy as HTML": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy as RTF": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Copy debug info to clipboard": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Copy to Clipboard": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Could not Load Session\n\nSession file is either corrupted or not valid.": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Couldn't check for updates": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Count": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Courier New": {
+      "comment": "StyleUI.swift",
+      "extractionState": "manual"
+    },
+    "Create": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Create New Language...": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Create Placeholders": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Create new…": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Current Line Indicator": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Current recorded macro": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Custom Backup Directory": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom URL": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "Custom colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom date time format": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom extension": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom format:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom icon colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Custom search engine URL": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Customize Toolbar…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Customize insert Date Time": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Customize maximum length:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Customized colours back to the Black tone": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Customized tone colours": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Cut": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Cut Binary Content": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Cut Bookmarked Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Dark Mode": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Dark mode": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Date Time (customized)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Date Time (long)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Date Time (short)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Deactivate Word Wrap globally": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Debug Info": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Debug Info…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Decimal separator": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Decrease Line Indent": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Default": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Default (one window gets files opened from outside)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Default Directory": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Default Directory (Open/Save)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Default ext.:": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Default keywords": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Default language": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Default style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Define Large File Size:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Define your language…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Delete": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Delete Command": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Delete File failed": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Delete Macro": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Delete the command \"%@\"?": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Delete the macro \"%@\"?": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Delimiter": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Delimiter %@ style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Delimiter selection settings (⌘ + double-click)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Description": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Direction": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Directory": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Disable": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Disable selected languages": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Disable selected text drag-and-drop": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Disabled items": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Discovering file candidates...": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Display": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Display bookmark": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Distraction Free Mode": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Distraction Free text width": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Distraction Free:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Do you want to replace all occurrences in all documents in the selected Project Panel(s)?": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Do you want to save the current file anyway?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Dock": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Document List": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Document Map": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Document Peeker": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Document Switcher": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Document Switcher (⌃Tab)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Documentation": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Documents": {
+      "comment": "TabBarView.swift",
+      "extractionState": "manual"
+    },
+    "Don't Save": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Don't Save Any": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Don't check at launch time": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Don't move to the following occurrence": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Dot": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Double click to close document": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Double-click an item to change its shortcut. Items in red share a shortcut with another item.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Down": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Draw a coloured bar on active tab": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "DuckDuckGo": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Duplicate Current Line": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Duplicate Theme": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Duplicate…": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Dynamic width": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "EOL (CRLF)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "EOL Conversion": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "EOL to Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Edit": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Edit Popup ContextMenu": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Edit Tab ContextMenu": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Editing 1": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Editing 2": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Empty Recent Files List": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Enable": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Enable Column Selection to Multi-Editing": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable Copy/Cut Line without selection": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable Large File Restriction (no syntax highlighting)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable MRU behaviour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable Multi-Editing (⌘-click / ⌘-select)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable Save All confirm dialog": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable at launch": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable at quit": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable auto-completion on each input": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable for all opened files": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable for current file": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable fullbox mode": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable scrolling beyond last line": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable session snapshot and periodic backup": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Enable virtual space": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Encoding": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Encoding — click to change": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Errors are always logged; with this on, details such as files changing on disk are logged too.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Escape:": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Every extension that comes with %@ is installed.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Example: https://www.google.com/search?q=$(CURRENT_WORD) — $(CURRENT_WORD) is replaced by the selected text.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Exit on close the last tab": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Export": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Export successful.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Export to HTML…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Export to RTF…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Export…": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Ext.": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Ext.:": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Extended (\\n, \\r, \\t, \\0, \\x…)": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Extensions": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Extensions loading": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "Extensions:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Extra word characters": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Extras 1": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Extras 2": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Failed to copy to the clipboard.": {
+      "comment": "Printing.swift",
+      "extractionState": "manual"
+    },
+    "Failed to export.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Failed to import the context menu.": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Failed to import the shortcuts.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Failed to import the theme.": {
+      "comment": "StyleCommands.swift",
+      "extractionState": "manual"
+    },
+    "Failed to import.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Failed to save file.\nIt seems there's not enough space on disk to save file.\nYour file is not saved.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Failed to write the file.": {
+      "comment": "Printing.swift",
+      "extractionState": "manual"
+    },
+    "Fast": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Features that slow down on very large files can be left off for them. Changes apply to large files opened afterwards.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "File": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "File Association": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "File Status Auto-Detection": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Files of type:": {
+      "comment": "FileDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Fill Directory field based on active document": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Fill Find Field with Selected Text": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Fill Find in Files Directory Field Based On Active Document": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Filter": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Filters": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Filters help": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find (Volatile) Next": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Find (Volatile) Previous": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Find All": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Find All in All Opened Documents": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find All in Current Document": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find Characters in Range...": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find Characters in Range…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Find In Files progress...": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Find Mark Style": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Find Next": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find Previous": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find dialog remains open after search that outputs to results window": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Find history size": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Find history size:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Find in Files": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find in Files filters follow the active document's extension": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Find in Files: prefer on-disk file content over open buffers": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Find in Files…": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "Find in Projects": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find in Projects…": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Find in search results": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Find in these search results…": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find next": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find next (Return)": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find previous": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find previous (Shift+Return)": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find status": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find what": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Find what:": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Find window tabs": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Find your setting here": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Find:": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Find: Reached document beginning, first occurrence from the bottom found.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Find: Reached document end, first occurrence from the top found.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Find…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "First Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Focus on Another View": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Fold All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Fold Current Level": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Fold Level": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Fold Margin Style": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Fold all": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Folder Name": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Folder as Workspace": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Folding in comment style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Follow current document": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Follow macOS": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Following symbolic links can make the Folder as Workspace panel slow or freeze when a link points back to one of its parent folders.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Font Style": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Font name": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Font name:": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Font options": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Font size": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Font size:": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Footer": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Force at beginning of line": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Foreground color": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Foreground colour": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Format (Line ending)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Format:": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Frame": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Frame width": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "From": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "From character": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Full file name path": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Function Completion": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Function List": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Function Parameters Hint": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Function Parameters Next Hint": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Function Parameters Previous Hint": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Function and word completion": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Function completion": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Function parameters hint on input": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "General": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Generate %@ digest": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Generate %@ digest from files": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Generate from Files…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Generate from Selection into Clipboard": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Generate…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Global Styles": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Global Styles : %@": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Global override": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Go": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Go to Matching Brace": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Go to Next Change": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Go to Previous Change": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Go to settings": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Go to…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Google": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Group by View": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "HEX -> ASCII": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "HTML Decimal": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "HTML Hexadecimal": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "HTML Name": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Header": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Header and Footer": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Help": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Hex": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Hide": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Hide %@": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Hide Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Hide Others": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Hide search results": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Hide search results (Esc)": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Highlight Matching Tags": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Highlight all": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Highlight all matches of the current search in the active document while typing": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Highlight another view": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Highlight background": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Highlight comment/php/asp zone": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Highlight tag attributes": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Highlighting": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Hits: %@": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Hits: 0": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "How ASCII -> HEX writes its result.": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "I'm going nowhere": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "INS": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Icon colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Icons": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "If you don't create them, or close them later, those files are left out of the session when %@ quits. Make a copy of the session file first if you want to keep it as it is.": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "If you don't create them, or close them later, those files are left out of this session when it is saved again.": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Ignore Case & Whole Word": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Ignore case": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Ignore numbers": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Import": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Import Context Menu (contextMenu.xml)…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Import Shortcuts (shortcuts.xml)…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Import Style Themes…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Import successful.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Import…": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "In Locale Order": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "In all sub-folders": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "In hidden folders": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "In selection": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "In the title bar (Mac style)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Increase Line Indent": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Increase by:": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Incremental Search": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Incremental search": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Incremental search status": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Indent": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Indent Guide": {
+      "comment": "Toolbar.swift",
+      "extractionState": "manual"
+    },
+    "Indent Settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Indent settings per language are on the Indentation page.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Indent size": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Indent size:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Indent using:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Indentation": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Initial number:": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Insert": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Insert / overtype — click to toggle": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Insert Blank Line Above Current": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Insert Blank Line Below Current": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Insert a space between hex codes": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "Insert a variable": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Insert selection:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Install": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Install Extension…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Install from File…": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Interface language": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Invalid action": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Invalid path.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Inverse Bookmark": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Invert": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Italic": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Its build has no update address. Set UPDATE_FEED_URL in branding.env (a small JSON file or a GitHub release) and build again.": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Its folder is moved to the Trash.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Join Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Jump Down": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Jump Up": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Keep": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Keep %@'s Version": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Keep selection when right-click outside of selection": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Keyword set": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Keyword set %@": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Keywords": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Keywords Lists": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Language": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Language Menu": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Language — click to change": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Languages": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Large File Restriction": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Large file size in MB": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Large icons": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Last Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Later": {
+      "comment": "AppDelegate.swift",
+      "extractionState": "manual"
+    },
+    "Leading:": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Leave Them Out": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Leave this mode": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Left padding": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Left part": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Left:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Length and lines": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Length and lines — double-click for the summary": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Letters, digits and _ are always word characters. Adding characters changes double-click selection, whole-word search and smart highlighting.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Letters: d day, M month, y year, G era, H hour (0–23), h hour (1–12), m minutes, s seconds, a AM/PM. Used by Edit › Insert › Date Time (customized).": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Light mode": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Line": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Line Number": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Line Operations": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Line Wrap": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Line comment position": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Line ending": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "Line ending — click to convert": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "List of open documents": {
+      "comment": "TabBarView.swift",
+      "extractionState": "manual"
+    },
+    "Live highlight": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Ln : %@    Col : %@    Pos : %@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Load Session…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Localization": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Locate Current File": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Lock (no drag and drop)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Locked in Finder": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Log folder": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Look & Feel": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "MB (1 – 2046)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "MIME Tools": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "MISC.": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Mac model": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Macro": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Macro to run:": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Macros": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Main View": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Main menu": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Make auto-completion list brief": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Make fold commands toggleable": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Make language menu compact": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Make selected languages available": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Manage Extensions": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Manage Extensions…": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Margin Settings (Unit: mm)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Margins/Border/Edge": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Mark": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Mark All": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Mark…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Match Case & Whole Word": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Match Case Only": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Match Whole Word Only": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Match case": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Match whole word only": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Matched pair %@ %@ character": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Matched pair %@:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Matching:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max characters to auto-fill": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max characters to auto-fill Find field from selection:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max. number of entries": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max. number of entries:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max. tab label length": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Max. tab label length:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Maximum length": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Menu bar icon": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Menu bar icon:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Menus and system dialogs keep the macOS look.": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Middle part": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Minimize": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Minimize / Close to the menu bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Minimize to the menu bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Minimum size for auto-checking \"In selection\":": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Minimum size for auto-checking In selection": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Modified Time": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Modified Time Ascending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Modified Time Descending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Modify": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Modify File Path…": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Modify Shortcut/Delete Command…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Modify Shortcut/Delete Macro…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Monitoring (tail -f)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "More information": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Move Document": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move Down": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Move Down Current Line": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move Tab Backward": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move Tab Forward": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move Up": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Move Up Current Line": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move bar": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Move the bar to the top or bottom of the window": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Move to End": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move to New Window": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move to Other View": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move to Start": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Move to Trash": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Move/Clone Current Document": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Multi-Editing": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Multi-Instance & Date": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Multi-instance settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Multi-line": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Multi-select All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Multi-select Next": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Mute all sounds": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "My range:": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Name": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Name A to Z": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Name Z to A": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Name:": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Needs %@ %@ or later.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Nesting": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "New": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "New Document": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "New Workspace": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "New and Paste": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "New document": {
+      "comment": "TabBarView.swift",
+      "extractionState": "manual"
+    },
+    "New name": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Next Bookmark": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Next Search Result": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Next Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "No": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "No Cloud": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "No action": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "No application can open %@.": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "No background colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "No document is open.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "No extension commands. Extensions › Manage Extensions… installs extensions; the features that came as plugins in Notepad++ are on the Main menu tab.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "No extensions installed. Pick one on the Available tab, use Install from File…, or put an extension folder in the extensions folder.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "No files to open.": {
+      "comment": "Services.swift",
+      "extractionState": "manual"
+    },
+    "No language called \"%@\".": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "No shortcut conflicts for this item.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "No shortcut: the item can still be chosen from its menu.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "No text.": {
+      "comment": "Services.swift",
+      "extractionState": "manual"
+    },
+    "No underline": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Non-ASCII characters (128-255)": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Non-Printing Characters": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "None": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Normal": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Normal text": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Normal text file": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Number": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Number style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Number to Insert": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "OK": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "OVR": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Offset": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "On": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "On Selection": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "On losing focus": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Only file name": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Open": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Open All Recent Files": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Containing Folder": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Extensions Folder…": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Open File": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Folder": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Open Folder as Workspace…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Into": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Parser Folder": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Open Recent": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Release Page": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Open Selected Pathname(s)": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Open User Defined Language folder…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open Workspace…": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Open all files of folder instead of Folder as Workspace on folder drop": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Open documents": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Open in Default Viewer": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open in New Window": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open in Terminal": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Open session files in a new window": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Open the copy in a new tab": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Open with %@ by default": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Open with Default App": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Open:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Opening a file with the session or workspace extension (without the dot) loads it as a session or a Project Panel workspace instead of showing its text.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Opening a huge file of 2GB+ could take several minutes.\nDo you want to open it?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Opening delimiter": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Open…": {
+      "comment": "MenuBarExtra.swift",
+      "extractionState": "manual"
+    },
+    "Operators 1": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Operators 2 (separators required)": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Operators style": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Options…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Overtype Mode": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Padding": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Page Setup…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Partial": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Partial colours the accents of each symbol; Complete colours the whole symbol.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Paste": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Paste Binary Content": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Paste HTML Content": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Paste RTF Content": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Paste Special": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Paste to (Replace) Bookmarked Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Path": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Path A to Z": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Path Completion": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Path Z to A": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Peek on document map": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Peek on tab": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Performance": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Periodic backup": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Phrase not found": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Pin Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Plain Text": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Playback": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Please restart %@ to take effect.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Please save \"%@\" before opening it in a new window.": {
+      "comment": "ViewCommands.swift",
+      "extractionState": "manual"
+    },
+    "Plugin": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Plugin commands": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Position": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Post-It": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Preferences": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Preferences go back to how they were when %@ was first installed. Themes, languages, key bindings, macros, Run commands and the recent-files list are kept.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Preferences pages": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Preferences…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Prefix 1": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Prefix 2": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Prefix mode": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Prevent control character (C0 code) typing into document": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Previous Bookmark": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Previous Search Result": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Previous Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Print": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Print Now": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Print formfeed as page break": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Print line number": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Print…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Project": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Project %@": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Project Name": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Project Panel %@": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Project Panels": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Proper Case": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Proper Case (blend)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Purge for each search": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Purge for every search": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Quit %@": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Randomize Line Order": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Range Value problem": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Range end": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Range start": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Range:": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Read-Only for All Documents": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Read-Only on Current Document": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reading the file as %@ reloads it from disk.\nYour unsaved changes will be lost and can't be undone. Continue?": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Recent Files History": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Recent files are listed in File › Open Recent.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Redact Selection █ (Shift: ●)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Redo": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reduce": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Reduce or expand the window": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Regex backward search disabled": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Regular expression": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Release Notes": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Reload": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Reload Workspace": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Reload from Disk": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reloading will discard all modifications. Do you want to continue?": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Remember current session for next launch": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Remember inaccessible files from past session": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Remember last used directory": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Remember panel state with -nosession or extra windows": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Remove": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Remove All": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Remove Bookmarked Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Color": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Consecutive Duplicate Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Duplicate Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Empty Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Empty Lines (Containing Blank characters)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove Non-Bookmarked Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Remove the current language": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Remove the extension “%@”?": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Rename": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Rename Current Language Name": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Rename Current Tab": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Rename…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reopen the documents that are open now (or relaunch %@) to see their changes marked.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Replace": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Replace All": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace All in All Opened Documents": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace In Files progress...": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Replace in Files": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace in Projects": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace with": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace with:": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Replace your %@ context menu?": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Replace: 1 occurrence was replaced.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Replace: 1 occurrence was replaced. No more occurrences were found.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Replace: 1 occurrence was replaced. The next occurrence found.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Replace: Reached document beginning, started from bottom.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Replace: Reached document end, started from top.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "Replace…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reset": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Reset All Settings…": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Reset all settings to their defaults?": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Reset the theme \"%@\"?": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Restore Default Zoom": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Restore Recent Closed File": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Return": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Reveal in Finder": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reverse Line Order": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Reverse default date time order": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Review": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Right padding": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Right part": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Right:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Rotate to Left": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Rotate to Right": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Run": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Run - Error": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Run Macro Multiple Times": {
+      "comment": "Toolbar.swift",
+      "extractionState": "manual"
+    },
+    "Run a Macro Multiple Times": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Run a Macro Multiple Times…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Run commands": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Run until the end of file": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Run…": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Same as macOS": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Save": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save & Close": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Save All": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save Anyway": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save As": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save As…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Save Current Language Name As...": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Save Current Recorded Macro": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Save Current Recorded Macro…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Save Folder as Workspace": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "Save Macro": {
+      "comment": "Toolbar.swift",
+      "extractionState": "manual"
+    },
+    "Save Run Command": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Save Session…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Save a Copy As": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save a Copy As…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Save as Administrator…": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save as UTF-8": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save as type:": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save changes to \"%@\"?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Save failed: please check whether this file is opened in another program.\n%@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Saved changes colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Saved:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Save…": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Scintilla commands": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Scroll to the last line after update": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Search": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Search Engine": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "Search Engine (for command \"Search on Internet\")": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Search Mode": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Search Result window: show only one entry per found line if possible": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Search Results Window": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Search extensions": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Search functions": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Search on Internet": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Search only in found lines": {
+      "comment": "FindInFiles.swift",
+      "extractionState": "manual"
+    },
+    "Search result": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Search result : %@": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Search results": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Search results (%@)": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Search warning": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Searching": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Second View": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Security Warning\n\nThe saved macros and Run commands were changed outside %@, or have no trust record. ": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Sel %@ : %@ | %@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Sel : %@ x %@ -> %@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Sel : %@ | %@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Select All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Select All In-between {} [] or ()": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Select Word Under Caret when Nothing Selected": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Select a folder as backup directory": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Select a folder as default directory": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Select a folder from/to where %@ reads/writes its settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Select a folder to add in Folder as Workspace panel": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Select a folder to search from": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Select all": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Select and Find Next": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Select and Find Previous": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Select theme": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Select theme:": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Sentence case": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Sentence case (blend)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Session file ext.:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Session file extension": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Session loading": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "Session snapshot and periodic backup": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Set your cloud location path here:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Set your search engine here:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Settings": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Settings folder": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Settings on cloud": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Settings…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Shortcut": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "Shortcut Mapper…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Shortcut mapper": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Shortcut:": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Shortcuts": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Show All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show All Characters": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Control Characters & Unicode EOL": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show End of Line": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Indent Guide": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Log Folder": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show Next Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Non-Printing Characters": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Previous Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Space and Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Symbol": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Toolbar": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show Wrap Symbol": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Show buttons on inactive tabs": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show close button": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show in Finder": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show in margin": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show in margin and text": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show in text": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show pin button": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show the full path in the title bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show unsaved changes": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Show unsaved changes marks unsaved documents with a dot on their tab and in the window's close button, and \"* \" in document lists; unsaved work is kept either way when session snapshots are on. Alternate icons show a pencil for modified and a check mark for saved documents instead of the dot. Vertical puts the tabs in a column on the left of the editor; Multi-line wraps them onto more rows.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Simple": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Simple backup": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Simple keeps the previous version as name.bak beside the file; Verbose keeps dated copies in an nppBackup folder. Same-named files from different folders share one simple backup in a custom folder.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Single Line Comment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Single Line Uncomment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Size": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Size:": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Skip Current & Go to Next Multi-select": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Skip This Version": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Skipped %@ key(s) a Mac keyboard doesn't have.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Skipped %@ menu command(s) %@ doesn't have.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Slow (2500 = no blinking)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Small icons": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Smart Highlighting": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Some characters in \"%@\" can't be stored in %@.\nSave as UTF-8 instead?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Some extensions couldn't be loaded.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Some extensions need a newer version of %@ and weren't loaded.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Some files from your %@session are inaccessible. They can be opened as empty, read-only documents (placeholders).": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Some theme or language files failed to load": {
+      "comment": "AppDelegate.swift",
+      "extractionState": "manual"
+    },
+    "Sort By": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Sort Lines %@ Ascending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Sort Lines %@ Descending": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Sort Tabs": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Sort functions (A to Z) by default": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Space character(s)": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Space to TAB (All)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Space to TAB (Leading)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Split Lines": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Stack Overflow": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "Start Recording": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Status": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Status Bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Stop Recording": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Style": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Style All Occurrences of Token": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Style Configurator": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Style Configurator…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Style One Token": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "Styler": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Styler Dialog": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Styler: %@": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Suffix 1": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Suffix 2": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Summary": {
+      "comment": "ViewCommands.swift",
+      "extractionState": "manual"
+    },
+    "Summary…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Supported file types": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Swap Find with Replace": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Swap mode": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Switch %@ on or off": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Switch Off": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Symbolic links": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Sync Horizontal": {
+      "comment": "Toolbar.swift",
+      "extractionState": "manual"
+    },
+    "Sync Vertical": {
+      "comment": "Toolbar.swift",
+      "extractionState": "manual"
+    },
+    "Synchronize Across Views": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Synchronize Horizontal Scrolling": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Synchronize Vertical Scrolling": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "System Accent": {
+      "comment": "MainWindow+Settings.swift",
+      "extractionState": "manual"
+    },
+    "TAB to Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Tab Bar": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Tab character": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Test run: file associations were not changed.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Text Direction LTR": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Text Direction RTL": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Text to Insert": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "The \"In selection\" checkbox state has been automatically modified.\nPlease verify the search condition before performing the action.": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "The Program to Run": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "The colours belong to the theme in use (also in Style Configurator › Global Styles), so light and dark themes keep their own.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "The command is empty.": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "The command-line tool works from inside the app bundle.\n": {
+      "comment": "LaunchCommands.swift",
+      "extractionState": "manual"
+    },
+    "The context menu was imported.": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "The current workspace was modified. Do you want to save the current project?": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "The document is dirty. Please save the modification before monitoring it.": {
+      "comment": "ViewCommands.swift",
+      "extractionState": "manual"
+    },
+    "The document is read-only.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "The extension couldn't be removed.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "The extension “%@” couldn't be loaded.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "The extension “%@” stopped with an error.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "The file \"%@\" doesn't exist anymore.\nKeep this file in editor?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The file \"%@\" will be moved to the Trash and this document will be closed.\nContinue?": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "The file cannot be saved and it may be protected.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The file cannot be saved and it may be protected.\nYou don't have permission to write \"%@\".": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The file cannot be saved: the disk is read-only.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The file couldn't be written.": {
+      "comment": "FileDialogs.swift",
+      "extractionState": "manual"
+    },
+    "The file is already opened in %@.": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "The file is read-only and cannot be saved.\nPlease remove read-only then save your file.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The file isn't a contextMenu.xml or tabContextMenu.xml file.": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "The file isn't a shortcuts file.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "The file should exist to be monitored.": {
+      "comment": "ViewCommands.swift",
+      "extractionState": "manual"
+    },
+    "The folder (for example in iCloud Drive) holds your themes, user-defined languages, function-list and auto-completion files, and key bindings.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "The given occurrence cannot be found. You may have forgotten to check \"Wrap around\" (to ON), \"Match case\" (to OFF), or \"Match whole word only\" (to OFF).": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "The given regular expression matches empty strings.": {
+      "comment": "SearchController.swift",
+      "extractionState": "manual"
+    },
+    "The length of your input is very long and won't be saved for your next session.": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "The new language is used the next time %@ starts. -L on the command line picks one for a single launch.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "The pasted text contains invisible characters (such as line breaks or control characters). They will be part of the search.": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "The path you're trying to open doesn't exist.": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "The previous version of the file could not be saved into the backup folder at \"%@\".": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "The shortcuts were imported.": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "The specified name cannot be empty, or it cannot contain only space(s) or TAB(s).": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "The specified name is already in use on another tab.": {
+      "comment": "Actions.swift",
+      "extractionState": "manual"
+    },
+    "The theme \"%@\" was added.": {
+      "comment": "StyleCommands.swift",
+      "extractionState": "manual"
+    },
+    "The workspace could not be opened.\nIt seems the file to open is not a valid project file.": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "The workspace could not be saved.\n%@": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "They won't run until you review them and choose Run › Validate Saved Commands and Macros.": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "This folder can't be written to; choose another one.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "This name is used by another language, please give another one.": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "Times New Roman": {
+      "comment": "StyleUI.swift",
+      "extractionState": "manual"
+    },
+    "Toggle Bookmark": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Toggle Full Screen Mode": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Toggle Macro Recording": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Toggle Single Line Comment": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Tones": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Tones colour the parts %@ draws itself: tab bar, status bar, panel headers and panels. ": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Toolbar": {
+      "comment": "Preferences.swift",
+      "extractionState": "manual"
+    },
+    "Tools": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Transparency": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Transparency level": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Treat backslash as escape character for SQL": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Treat each line as a separate string": {
+      "comment": "ToolsWindows.swift",
+      "extractionState": "manual"
+    },
+    "Trigger backup on modification every": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Trim Leading Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Trim Leading and Trailing Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Trim Trailing Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Trim both and EOL to Space": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Type": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Type A to Z": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Type Z to A": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Type a shortcut": {
+      "comment": "ShortcutMapper.swift",
+      "extractionState": "manual"
+    },
+    "Typing mode": {
+      "comment": "StatusBarView.swift",
+      "extractionState": "manual"
+    },
+    "UDL Error": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "URI customized schemes": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "URI customized schemes:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Underline": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Undo": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Undo the Latest Added Multi-Select": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Unfold All": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Unfold Current Level": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Unfold Level": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Unfold all": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Unknown event \"%@\"; use one of %@.": {
+      "comment": "ExtensionHost.swift",
+      "extractionState": "manual"
+    },
+    "Unpin Tab": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Unsaved changes are about to be discarded! Do you want to save your changes before switching themes?": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Unsaved changes colour": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Unsaved:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Up": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "Update": {
+      "comment": "AppDelegate.swift",
+      "extractionState": "manual"
+    },
+    "Update silently": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Updates are available for extensions that come with %@.": {
+      "comment": "AppDelegate.swift",
+      "extractionState": "manual"
+    },
+    "Updates aren't set up for this copy": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Upper-case hex digits": {
+      "comment": "MimeConverter.swift",
+      "extractionState": "manual"
+    },
+    "Use Find dialog settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Use Selection for Find": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Use Shift+Return to search in the opposite direction": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Use default value": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Use default word character list": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Use monospaced font in Find dialog": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Use the first line of document as untitled tab name": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Used by Search on Internet. A custom URL uses $(CURRENT_WORD) where the search text goes.": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "User Defined Language": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "User Defined Language v2.1": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "User Defined Languages Collection (online)": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "User Defined Languages online help": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "User ext.:": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "User language": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "User language:": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "User-Defined": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "User-defined keywords": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Using %@ Style": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Validate Saved Commands and Macros": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Value": {
+      "comment": "Panels.swift",
+      "extractionState": "manual"
+    },
+    "Variable": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Variable:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Verbose backup": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Version": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Version %@ comes with this %@.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Vertical": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Vertical Edge Settings": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Vertical edge columns": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "View": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "View Current File in": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "View › Customize Toolbar… chooses which buttons are shown.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "WYSIWYG": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "What is Global override? Each ticked attribute of this style replaces that attribute in every ": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "When Find Dialog is Invoked": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Width:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Window": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Windows": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "Windows…": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "With snapshots on, unsaved changes and untitled documents come back at the next launch, and quitting never asks to save.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Word Completion": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Word Wrap": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Word character list": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Word completion": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Word wrap long lines": {
+      "comment": "SearchResultsPanel.swift",
+      "extractionState": "manual"
+    },
+    "Workspace": {
+      "comment": "WorkspacePanels.swift",
+      "extractionState": "manual"
+    },
+    "Workspace file ext.:": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Workspace file extension": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Would you like to create those placeholders?\n\n": {
+      "comment": "SessionFiles.swift",
+      "extractionState": "manual"
+    },
+    "Wrap around": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    },
+    "Write a diagnostic log": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Writing Extensions": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Yahoo!": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "Yes": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "You are here:": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "You can only drop files or folders but not both, because you're in dropping Folder as Workspace mode.\nYou have to enable \"Open all files of folder instead of Folder as Workspace on folder drop\" in Settings › Default Directory to make it work.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "You can't go further than:": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "You don't have permission to write \"%@\". Do you want to save it with administrator rights? macOS asks for an administrator's password.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "You have %@. Download the new version now?": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "You should type between 0 and 255.": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "You want to go to": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "You want to go to:": {
+      "comment": "SearchDialogs.swift",
+      "extractionState": "manual"
+    },
+    "You're up to date": {
+      "comment": "HelpMenu.swift",
+      "extractionState": "manual"
+    },
+    "Your backup file cannot be found (deleted from outside).\nSave it otherwise your data will be lost.\nDo you want to save file \"%@\"?": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Your changes to this theme are removed and it comes back as %@ ships it.": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "Your changes will be lost if you don't save them.": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "Your extensions are up to date.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "Zoom": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Zoom In": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "Zoom Out": {
+      "comment": "MenuBuilder.swift",
+      "extractionState": "manual"
+    },
+    "clearStyle:": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "ext": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "fx": {
+      "comment": "AutoCompletion.swift",
+      "extractionState": "manual"
+    },
+    "http, https, ftp, mailto and file links are always recognised. Double-click a link to open it.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "https://www.google.com/search?q=$(CURRENT_WORD)": {
+      "comment": "EditCommands.swift",
+      "extractionState": "manual"
+    },
+    "length : %@    lines : %@": {
+      "comment": "MainWindowController.swift",
+      "extractionState": "manual"
+    },
+    "macOS asks %@ to open these files when you double-click them in Finder. You can also choose an app for a file type in Finder: Get Info › Open with › Change All.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "md mkdn": {
+      "comment": "UDLPanel.swift",
+      "extractionState": "manual"
+    },
+    "seconds": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "space-separated, no dots": {
+      "comment": "StyleConfigurator.swift",
+      "extractionState": "manual"
+    },
+    "styleAllOccurrences:": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "styleOneToken:": {
+      "comment": "ContextMenus.swift",
+      "extractionState": "manual"
+    },
+    "th character": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "times": {
+      "comment": "Macros.swift",
+      "extractionState": "manual"
+    },
+    "total documents: %@": {
+      "comment": "Switcher.swift",
+      "extractionState": "manual"
+    },
+    "“%@” couldn't be installed.": {
+      "comment": "ExtensionsWindow.swift",
+      "extractionState": "manual"
+    },
+    "⌘-double-clicking between the delimiters selects everything between them.": {
+      "comment": "PreferencePages.swift",
+      "extractionState": "manual"
+    },
+    "▼ Find Next": {
+      "comment": "FindPanel.swift",
+      "extractionState": "manual"
+    }
+  },
+  "version": "1.0"
+}

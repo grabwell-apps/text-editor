@@ -1,0 +1,1520 @@
+{
+ "entries": [
+  {
+   "isFunction": false,
+   "name": "False",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "None",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "True",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "and",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "as",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "assert",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "async",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "await",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "break",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "class",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "continue",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "def",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "del",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "elif",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "else",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "except",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "finally",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "for",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "from",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "global",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "if",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "import",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "in",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "is",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "lambda",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "nonlocal",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "not",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "or",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "pass",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "raise",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "return",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "try",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "while",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "with",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "yield",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ArithmeticError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "AssertionError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "AttributeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "BaseException",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "BlockingIOError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "BrokenPipeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "BufferError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "BytesWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ChildProcessError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ConnectionAbortedError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ConnectionError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ConnectionRefusedError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ConnectionResetError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "DeprecationWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "EOFError",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "Ellipsis",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "EnvironmentError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "Exception",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "False",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "FileExistsError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "FileNotFoundError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "FloatingPointError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "FutureWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "GeneratorExit",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "IOError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ImportError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ImportWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "IndentationError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "IndexError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "InterruptedError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "IsADirectoryError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "KeyError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "KeyboardInterrupt",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "LookupError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "MemoryError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ModuleNotFoundError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "NameError",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "None",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "NotADirectoryError",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "NotImplemented",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "NotImplementedError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "OSError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "OverflowError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "PendingDeprecationWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "PermissionError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ProcessLookupError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "RecursionError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ReferenceError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ResourceWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "RuntimeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "RuntimeWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "StopAsyncIteration",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "StopIteration",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "SyntaxError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "SyntaxWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "SystemError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "SystemExit",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "TabError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "TimeoutError",
+   "overloads": []
+  },
+  {
+   "isFunction": false,
+   "name": "True",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "TypeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnboundLocalError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnicodeDecodeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnicodeEncodeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnicodeError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnicodeTranslateError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UnicodeWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "UserWarning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ValueError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "Warning",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "ZeroDivisionError",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "abs",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "x"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "all",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "any",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "ascii",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "bin",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "number"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "bool",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "x=False"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "breakpoint",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "bytearray",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "source=b''",
+      "encoding=None",
+      "errors=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "bytes",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "source=b''",
+      "encoding=None",
+      "errors=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "callable",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "chr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "i"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "classmethod",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "compile",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "source",
+      "filename",
+      "mode",
+      "flags=0",
+      "dont_inherit=False",
+      "optimize=-1",
+      "_feature_version=-1"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "complex",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "real=0",
+      "imag=0"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "copyright",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "credits",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "delattr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "name"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "dict",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "mapping_or_iterable=None",
+      "**kwargs"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "dir",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "divmod",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "x",
+      "y"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "enumerate",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable",
+      "start=0"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "eval",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "source",
+      "globals=None",
+      "locals=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "exec",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "source",
+      "globals=None",
+      "locals=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "exit",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "code=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "filter",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "function",
+      "iterable"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "float",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "x=0"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "format",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "value",
+      "format_spec=''"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "frozenset",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable=()"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "getattr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "name",
+      "default=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "globals",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "hasattr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "name"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "hash",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "help",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "*args",
+      "**kwds"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "hex",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "number"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "id",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "input",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "prompt=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "int",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "x=0",
+      "base=10"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "isinstance",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "class_or_tuple"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "issubclass",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "cls",
+      "class_or_tuple"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "iter",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "sentinel=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "len",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "license",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "list",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable=()"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "locals",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "map",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "function",
+      "*iterables"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "max",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable_or_first",
+      "*rest",
+      "key=None",
+      "default=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "memoryview",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "object"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "min",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable_or_first",
+      "*rest",
+      "key=None",
+      "default=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "next",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterator",
+      "default=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "object",
+   "overloads": [
+    {
+     "description": "",
+     "params": [],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "oct",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "number"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "open",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "file",
+      "mode='r'",
+      "buffering=-1",
+      "encoding=None",
+      "errors=None",
+      "newline=None",
+      "closefd=True",
+      "opener=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "ord",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "c"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "pow",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "base",
+      "exp",
+      "mod=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "print",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "*objects",
+      "sep=' '",
+      "end='\\n'",
+      "file=None",
+      "flush=False"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "property",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "fget=None",
+      "fset=None",
+      "fdel=None",
+      "doc=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "quit",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "code=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "range",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "start_or_stop",
+      "stop=None",
+      "step=1"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "repr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "reversed",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "sequence"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "round",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "number",
+      "ndigits=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "set",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable=()"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "setattr",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj",
+      "name",
+      "value"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "slice",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "start_or_stop",
+      "stop=None",
+      "step=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "sorted",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable",
+      "key=None",
+      "reverse=False"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "staticmethod",
+   "overloads": []
+  },
+  {
+   "isFunction": true,
+   "name": "str",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj=''",
+      "encoding=None",
+      "errors=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "sum",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable",
+      "start=0"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "super",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "type=None",
+      "obj=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "tuple",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "iterable=()"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "type",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj_or_name",
+      "bases=None",
+      "namespace=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "vars",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "obj=None"
+     ],
+     "returns": ""
+    }
+   ]
+  },
+  {
+   "isFunction": true,
+   "name": "zip",
+   "overloads": [
+    {
+     "description": "",
+     "params": [
+      "*iterables"
+     ],
+     "returns": ""
+    }
+   ]
+  }
+ ],
+ "extraWordChars": "",
+ "ignoreCase": false,
+ "separator": ",",
+ "startFunc": "(",
+ "stopFunc": ")"
+}

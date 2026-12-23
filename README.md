@@ -49,7 +49,7 @@ Apple silicon · free and open source (MIT)
 
 ## Install
 
-1. Download `Grabwell.Text.Editor-<version>.dmg` from the
+1. Download `Grabwell-Text-Editor-<version>.dmg` from the
    [latest release](https://github.com/grabwell-apps/text-editor/releases/latest), open it and drag
    **Grabwell Text Editor** to Applications.
 2. The app is free and isn't signed with an Apple Developer ID, so macOS refuses to open it the first time. Open it

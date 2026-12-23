@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Packages a built app for installing without the source: build/release/<APP_NAME>-<VERSION>.dmg (the app and a link to
+# Packages a built app for installing without the source: build/release/<APP_NAME with hyphens>-<VERSION>.dmg (the app and a link to
 # Applications), INSTALL.txt and SHA256SUMS.txt. Run ./scripts/build-app.sh first.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -11,7 +11,8 @@ BUILT=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP/Con
 codesign --verify --deep "$APP"
 
 OUT=build/release
-NAME="$APP_NAME-$VERSION"
+# Hyphens instead of spaces: GitHub renames uploaded files with spaces, which would break SHA256SUMS.txt.
+NAME="${APP_NAME// /-}-$VERSION"
 rm -rf "$OUT"; mkdir -p "$OUT"
 
 cat > "$OUT/INSTALL.txt" <<NOTES
